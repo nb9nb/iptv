@@ -3,9 +3,6 @@
 #EXTINF:-1 group-title="cctv",cctv5
 http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2024078401_dlna.m3u8
 
-#EXTINF:-1 group-title="cctv",bjws
-http://bztv.tvbus.cc:8081/cdnlive/bjws.m3u8?ysp
-
 #EXTINF:-1 group-title="cctv",ifeng
 http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 
@@ -59,3 +56,26 @@ https://nprdmcoitunes.akamaized.net/hls/live/2034276/itls/playlist.m3u8
 
 #EXTINF:-1 group-title="douban",ufm1003
 http://14023.live.streamtheworld.com/KXJZ.mp3
+
+#EXTINF:-1 group-title="cctv",new CCTV1
+http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2024078201_dlna.m3u8
+
+#EXTINF:-1 group-title="cctv",new CCTV111
+http://219.147.245.238:25480/newlive/live/hls/1/live.m3u8
+
+#EXTINF:-1 group-title="cctv",new CCTV1q1
+http://192.151.150.154/live/cctv1hd.m3u8
+
+#EXTINF:-1 group-title="cctv",new CCTV13
+http://173.208.234.146/live/cctv13.m3u8?zbj
+
+#EXTINF:-1 group-title="cctv",new bjtw
+http://58.56.162.102:4466/newlive/live/hls/20/live.m3u8
+
+#EXTINF:-1 group-title="cctv",new bjtw2
+http://175.22.123.94:5003/bjws.m3u8?token=7375646f8e777d88e7f7f75380ba12139b1d3ca1&z=1f4e
+
+#EXTINF:-1 group-title="cctv",new bjtw3
+http://43.175.120.172/outlivecloud-cdn.ysp.cctv.cn/ysp/2024052703.m3u8
+
+
